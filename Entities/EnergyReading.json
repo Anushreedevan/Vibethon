@@ -1,0 +1,47 @@
+{
+  "name": "EnergyReading",
+  "type": "object",
+  "properties": {
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the reading was taken"
+    },
+    "total_consumption": {
+      "type": "number",
+      "description": "Total power consumption in kWh"
+    },
+    "refrigerator": {
+      "type": "number",
+      "description": "Refrigerator power consumption in kWh"
+    },
+    "ac": {
+      "type": "number",
+      "description": "Air conditioner power consumption in kWh"
+    },
+    "washing_machine": {
+      "type": "number",
+      "description": "Washing machine power consumption in kWh"
+    },
+    "lighting": {
+      "type": "number",
+      "description": "Lighting power consumption in kWh"
+    },
+    "other": {
+      "type": "number",
+      "description": "Other appliances power consumption in kWh"
+    },
+    "bill_amount": {
+      "type": "number",
+      "description": "Calculated bill amount in rupees"
+    },
+    "month": {
+      "type": "string",
+      "description": "Month of the reading (YYYY-MM format)"
+    }
+  },
+  "required": [
+    "timestamp",
+    "total_consumption"
+  ]
+}
